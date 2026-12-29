@@ -1,0 +1,13 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies and local secrets
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
